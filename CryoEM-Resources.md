@@ -9,6 +9,6 @@
 * [3DEM Conventions](https://github.com/azazellochg/3DEM-conventions)
 
 # Events
-*[3DEM Events](http://www.emdatabank.org/3dem_events.html)
-*[NRAMM Events](http://nramm.nysbc.org/workshops-and-courses/?lcp_page0=1#lcp_instance_0)
+* [3DEM Events](http://www.emdatabank.org/3dem_events.html)
+* [NRAMM Events](http://nramm.nysbc.org/workshops-and-courses/?lcp_page0=1#lcp_instance_0)
 
