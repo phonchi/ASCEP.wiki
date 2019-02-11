@@ -1,3 +1,6 @@
+## Calculate FSC manually
+Using [e2proc3d](http://sphire.mpg.de/wiki/doku.php?id=pipeline:utilities:e2proc3d)
+
 ## [CryoSparc](https://discuss.cryosparc.com/t/tight-corrected-and-loose-gsfsc-curves/201/5)
 
 ### No Mask:
