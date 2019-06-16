@@ -1,5 +1,12 @@
 Welcome to the ASCEP wiki!
 
+## Features
+1. Benchmark, develop, simulate data, interactive
+
+## Import Data
+1. From EMPIAR
+2. From tutorial data set
+
 ## Motion Correction
 ### Whole Frame Alignment
 1. MotionCorr (MotionCorr2, Relion, Warp)
