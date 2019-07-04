@@ -14,17 +14,19 @@ Welcome to the ASCEP wiki!
 3. Full-frame motion correction (CryoSparc)
 4. Optical Flow (Xmipp)
 ### Per-particle based alignment
-1. alignparts (CryoSparc(local, patch), alignparts-lmbfgs)
+1. [alignparts](https://sites.google.com/site/rubinsteingroup/direct-detector-align_lmbfgs) (CryoSparc(local, patch), alignparts-lmbfgs)
 2. Bayesian Polishing (Relion, 3D Reference required)
 
 ## CTF Estimation
 ### Whole Frame
-1. ctffind (CisTEM)
-2. gctf
+1. [CTFFIND](http://grigoriefflab.janelia.org/ctffind4) (CisTEM)
+2. gCTF
 ### Patch-based/tilt data
 1. Patch-Based CTF Estimation (CryoSparc, Warp)
+2. [goCTF](https://www.lsi.umich.edu/science/centers-technologies/cryo-electron-microscopy/research/goctf)
 ### Per-particel
-1. ctf refinement (Relion)
+1. CTF refinement (Relion/CisTEM)
+
 
 ## Particle-pickeing
 ### Semi-superviesd
@@ -59,3 +61,6 @@ Welcome to the ASCEP wiki!
 
 ## 3D classification
 1. Relion
+
+## 3D Variability
+1.CryoSparc
