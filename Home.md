@@ -25,17 +25,17 @@ Welcome to the ASCEP wiki!
 1. Patch-Based CTF Estimation (CryoSparc, Warp)
 2. [goCTF](https://www.lsi.umich.edu/science/centers-technologies/cryo-electron-microscopy/research/goctf)
 ### Per-particel
-1. CTF refinement (Relion/CisTEM)
+1. CTF refinement (Relion/CisTEM, 3D Reference required)
 
 
 ## Particle-pickeing
 ### Semi-superviesd
-1. Topaz
+1. [Topaz](https://github.com/tbepler/topaz)
 2. Cryolo
 ### Template-based
 1. Relion, CryoSparc
 ### Automatic
-1. DoG, loG
+1. DoG, LoG
 
 ## 2D classification
 ### MRA-based
@@ -63,4 +63,4 @@ Welcome to the ASCEP wiki!
 1. Relion
 
 ## 3D Variability
-1.CryoSparc
+1. CryoSparc
