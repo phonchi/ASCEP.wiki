@@ -3,7 +3,7 @@ Welcome to the ASCEP wiki!
 ## Features
 1. Benchmark, develop, simulate data, interactive
 2. for micrograph noise2noise, devonv
-3. for 2D mra, k-means, r-sup
+3. for 2D mra, k-means(sklearn all?), r-sup, tsne(sklearn all? umap)
 4. for particles pca, mpca, hosvd 
 5. simulation data
 
