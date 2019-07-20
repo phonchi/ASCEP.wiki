@@ -2,6 +2,11 @@ Welcome to the ASCEP wiki!
 
 ## Features
 1. Benchmark, develop, simulate data, interactive
+2. for micrograph noise2noise, devonv
+3. for 2D mra, k-means, r-sup
+4. for particles pca, mpca, hosvd 
+5. simulation data
+
 
 ## Import Data
 1. From EMPIAR
