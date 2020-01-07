@@ -5,7 +5,7 @@ Welcome to the ASCEP wiki!
 2. for micrograph noise2noise, devonv
 3. for 2D mra, k-means(sklearn all?), r-sup, tsne(sklearn all? umap)
 4. for particles pca, mpca, hosvd 
-5. simulation data
+5. simulation data (including data from continous conformation described [here](https://github.com/evanseitz/cryoEM_synthetic_continua) )
 
 
 ## Import Data
