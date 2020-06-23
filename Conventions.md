@@ -1,5 +1,5 @@
 ## Contrast
-White on Black - Relion, Xmipp, EMAN2, CryoSparc (It will invert during processing)
+White on Black - Relion, Xmipp, EMAN2, CryoSparc (Cryo-EM data is typically recorded as Black on White but will invert during processing)
 
 Black on White - Frealign (CisTEM)
 
